@@ -4628,6 +4628,9 @@ select {
 .min-h-screen {
   min-height: 100vh;
 }
+.midi-h-screen {
+  min-height: 30vh;
+}
 .w-0 {
   width: 0px;
 }
@@ -5839,7 +5842,9 @@ select {
   color: rgb(var(--color-theme-1) / var(--tw-text-opacity));
 }
 .text-logo{
-  color: #7ed957;
+  color: #c0e1ff; 
+  /* #cb6ce6; */
+  font-weight: 700;
 }
 .text-warning {
   --tw-text-opacity: 1;

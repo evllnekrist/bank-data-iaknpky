@@ -17,6 +17,7 @@ return [
     */
 
     'name' => env('APP_NAME', 'Laravel'),
+    'name_html' => env('APP_NAME_HTML', 'Laravel'),
 
     /*
     |--------------------------------------------------------------------------

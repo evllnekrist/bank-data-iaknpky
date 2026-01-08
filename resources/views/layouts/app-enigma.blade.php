@@ -25,7 +25,7 @@
             .background-img {
                 width: 100%;
                 height: 100vh;
-                background: linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.5));
+                background: linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.1));
                 background-size: cover;
                 background-position: center;
                 background-repeat: no-repeat;
@@ -86,8 +86,12 @@
 
                 if (allowedRoutes.includes(path)) { // Check if the current route is in the allowed routes
                     const images = [ // Define the list of images
-                        '/img/kebun-raya-katingan-1.jpg',
-                        '/img/kebun-raya-katingan-2.jpg'
+                        '/img/gedung-utama.png',
+                        '/img/wpp-1.jpg',
+                        '/img/wpp-2.jpg',
+                        '/img/wpp-3.jpg',
+                        '/img/wpp-5.jpg',
+                        '/img/wpp-7.jpg',
                     ];
 
                     const randomImage = images[Math.floor(Math.random() * images.length)]; // Pick a random image
@@ -95,7 +99,7 @@
                     // Add the class and set the background image
                     $("#content-wrap")
                         .addClass('background-img')
-                        .css('background-image', `linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.5)), url(${randomImage})`);
+                        .css('background-image', `linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.1)), url(${randomImage})`);
                 }
             });
         </script>

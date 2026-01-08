@@ -3,11 +3,11 @@
 <div class="h-[70px] md:h-[65px] z-[51] border-b border-white/[0.08] mt-12 md:mt-0 -mx-5 sm:-mx-8 md:-mx-0 px-3 md:border-b-0 relative md:fixed md:inset-x-0 md:top-0 sm:px-8 md:px-10 md:pt-10 md:bg-gradient-to-b md:from-slate-100 md:to-transparent dark:md:from-darkmode-700 before:content-[''] before:absolute before:h-[65px] before:inset-0 before:top-0 before:mx-7 before:bg-primary/30 before:mt-3 before:rounded-xl before:hidden before:md:block before:dark:bg-darkmode-600/30 after:content-[''] after:absolute after:inset-0 after:h-[65px] after:mx-3 after:bg-primary after:mt-5 after:rounded-xl after:shadow-md after:hidden after:md:block after:dark:bg-darkmode-600">
     <div class="flex h-full items-center">
         <!-- BEGIN: Logo -->
-        <a href="" class="-intro-x hidden md:flex xl:w-[100px]">
-            <img src="{{asset('img/logo-clean.png')}}" alt="Logo" class="w-6">
-            <span class="ml-3 mt-3 uppercase text-logo hidden xl:block">
-                {{ config('app.name', 'BankData') }}
+        <a href="" class="-intro-x hidden md:flex xl:w-[300px]">
+            <span class="ml-1 mr-3 text-logo hidden xl:block">
+                {!! config('app.name_html', 'BankData') !!}
             </span>
+            <img src="{{asset('img/logo-clean.png')}}" alt="Logo" class="w-10">
         </a>
         <!-- END: Logo -->
         <!-- BEGIN: Breadcrumb -->
@@ -197,7 +197,8 @@
                     <a  href="{{route('password.request')}}" target="_blank"
                         class="cursor-pointer flex items-center p-2 transition duration-300 ease-in-out rounded-md hover:bg-slate-200/60 dark:bg-darkmode-600 dark:hover:bg-darkmode-400 dropdown-item hover:bg-white/5"><i data-tw-merge="" data-lucide="lock" class="stroke-1.5 mr-2 h-4 w-4"></i>
                         Reset Password</a>
-                    <a  href="{{route('faq')}}"
+                        <!-- href="{{route('faq')}}" -->
+                    <a  href="https://t.me/iaknpky_bankdata_bot" target="_blank" placeholder="Kamu akan dihubungkan ke bot untuk FAQ web ini, pastikan memiliki telegram"
                         class="cursor-pointer flex items-center p-2 transition duration-300 ease-in-out rounded-md hover:bg-slate-200/60 dark:bg-darkmode-600 dark:hover:bg-darkmode-400 dropdown-item hover:bg-white/5"><i data-tw-merge="" data-lucide="help-circle" class="stroke-1.5 mr-2 h-4 w-4"></i>
                         Tanya?</a>
                     <div class="h-px my-2 -mx-2 bg-slate-200/60 dark:bg-darkmode-400 bg-white/[0.08]">
